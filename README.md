@@ -42,17 +42,9 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahmani143&show_icons=true&theme=blue-green&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahmani143&theme=blue-green&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahmani143&theme=blue-green&hide_border=true&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=rahmani143&theme=shadow_blue&no-bg=true)
+| GitHub Overview | Top Languages |
+| :---: | :---: |
+| ![GitHub overview](./assets/profile-stats.svg) | ![Top languages](./assets/top-languages.svg) |
 
 ---
 
