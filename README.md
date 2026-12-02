@@ -3,9 +3,7 @@
 | 💻 Software & Systems | 🤖 Embedded & Robotics |
 | :--- | :--- |
 | **Languages:** C++, Python, SQL, Embedded C, Bash, Verilog, SAP ABAP<br>**CS Concepts:** DSA, Systems Design, Concurrency, Linux Kernel, Computer Architecture<br>**Practices:** TDD, Code Reviews, RCA, Agile | **Hardware:** ESP32, Raspberry Pi Pico, Arduino, Siemens S7-1200 PLC, UART/SPI/I2C<br>**Projects:** Eco Mender Bot (FSM/PWM), Following Luggage (Feedback loops), Mecanum AGV<br>**Tools:** Siemens TIA Portal, ModelSim, Quartus |
-| 👁️ Vision & Edge AI | 🤖 Agentic AI & Cloud |
-| :--- | :--- |
-| **Drishti OS:** Real-time Linux vision pipelines (YOLOv8, ArcFace, RapidOCR)<br>**Object Detection:** Trained custom detection models reaching 95% mAP50<br>**Edge Optimization:** Reduced latency by 50% (300 ms to 150 ms), capping RAM at 2 GB | **WhatsApp AI Assistant:** Asynchronous LLM routing, Faster-Whisper, Gemini loops<br>**Brother Scheduler:** Voice parsing via Google ADK & ASAP/ALAP heuristics<br>**Data & Cloud:** KFUPM ingestion pipelines (+15% throughput), AWS, Docker, Kubernetes |
+| **👁️ Vision & Edge AI**<br><br>**Drishti OS:** Real-time Linux vision pipelines (YOLOv8, ArcFace, RapidOCR)<br>**Object Detection:** Trained custom detection models reaching 95% mAP50<br>**Edge Optimization:** Reduced latency by 50% (300 ms to 150 ms), capping RAM at 2 GB | **🤖 Agentic AI & Cloud**<br><br>**WhatsApp AI Assistant:** Asynchronous LLM routing, Faster-Whisper, Gemini loops<br>**Brother Scheduler:** Voice parsing via Google ADK & ASAP/ALAP heuristics<br>**Data & Cloud:** KFUPM ingestion pipelines (+15% throughput), AWS, Docker, Kubernetes |
 
 ---
 
